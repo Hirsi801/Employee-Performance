@@ -1,0 +1,63 @@
+feature_name
+Age
+Gender
+DistanceFromHome
+EmpEducationLevel
+EmpEnvironmentSatisfaction
+EmpHourlyRate
+EmpJobInvolvement
+EmpJobLevel
+EmpJobSatisfaction
+NumCompaniesWorked
+OverTime
+EmpLastSalaryHikePercent
+EmpRelationshipSatisfaction
+TotalWorkExperienceInYears
+TrainingTimesLastYear
+EmpWorkLifeBalance
+ExperienceYearsAtThisCompany
+ExperienceYearsInCurrentRole
+YearsSinceLastPromotion
+YearsWithCurrManager
+Attrition
+CareerStagnation
+OverallSatisfaction
+ExperienceDiversity
+WorkPressure
+EducationBackground_Human Resources
+EducationBackground_Life Sciences
+EducationBackground_Marketing
+EducationBackground_Medical
+EducationBackground_Other
+EducationBackground_Technical Degree
+MaritalStatus_Divorced
+MaritalStatus_Married
+MaritalStatus_Single
+EmpDepartment_Data Science
+EmpDepartment_Development
+EmpDepartment_Finance
+EmpDepartment_Human Resources
+EmpDepartment_Research & Development
+EmpDepartment_Sales
+EmpJobRole_Business Analyst
+EmpJobRole_Data Scientist
+EmpJobRole_Delivery Manager
+EmpJobRole_Developer
+EmpJobRole_Finance Manager
+EmpJobRole_Healthcare Representative
+EmpJobRole_Human Resources
+EmpJobRole_Laboratory Technician
+EmpJobRole_Manager
+EmpJobRole_Manager R&D
+EmpJobRole_Manufacturing Director
+EmpJobRole_Research Director
+EmpJobRole_Research Scientist
+EmpJobRole_Sales Executive
+EmpJobRole_Sales Representative
+EmpJobRole_Senior Developer
+EmpJobRole_Senior Manager R&D
+EmpJobRole_Technical Architect
+EmpJobRole_Technical Lead
+BusinessTravelFrequency_Non-Travel
+BusinessTravelFrequency_Travel_Frequently
+BusinessTravelFrequency_Travel_Rarely
